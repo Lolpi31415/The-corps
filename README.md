@@ -1,3 +1,5 @@
+# THIS IS AN UNOFFICIAL PASSION PROJECT NOT SPONSORED BY THE USNSCC
+
 # Hey there
 ## Cadet, Reviewer, interested parent, or interested child
 
@@ -9,3 +11,4 @@ This website will not be using any login or progress saving features to protect 
 I will also strive to not use ANY AI in the creation of this website.
 
 One last thing, just enjoy the site, its not going to be top notch, its not going to be able to rival anything AI made, but I hope you find some peace and clarity in the simplicity of this site.
+
