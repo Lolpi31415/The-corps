@@ -1,0 +1,216 @@
+/* welcome page variables */
+/* welcome - Body tag */
+/* logoholder - box at the tpo with logo and page desciption */
+/* abbname - abbreviation name with logoholder */
+/* projcetnm - logoholder page desc */
+/* option - the selecter card div class */
+
+/* do note most CSS is found from W3 schools and SoF*/
+
+
+
+.welcome,
+.welcome * {
+    box-sizing: border-box;
+}
+
+.welcome {
+    --corps-navy: #102a4c;
+    --deep-sea-navy: #081a31;
+    --cadet-blue: #367eae;
+    --uniform-gold: #e6b84a;
+    --page-ink: #172b43;
+    --secondary-text: #53677d;
+
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    color: var(--page-ink);
+    background: linear-gradient(180deg, #f8fafc 0%, #eaf0f6 100%);
+    font-family: system-ui, sans-serif;
+}
+
+.welcome .logoholder,
+.welcome .option {
+    width: min(1120px, calc(100% - 3rem));
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.welcome .logoholder {
+    padding: 1.25rem 0;
+    display: grid;
+    grid-template-columns: 3.75rem minmax(0, 1fr);
+    grid-template-rows: auto auto;
+    column-gap: 1rem;
+    border-bottom: 1px solid #d5deea;
+}
+
+.welcome .logo {
+    width: 3.75rem;
+    height: 3.75rem;
+    grid-column: 1;
+    grid-row: 1 / 3;
+    align-self: center;
+    border: 2px solid var(--uniform-gold);
+    border-radius: 50%;
+    object-fit: cover;
+    background: white;
+}
+
+.welcome .abbname,
+.welcome .projcetnm {
+    grid-column: 2;
+    margin: 0;
+}
+
+.welcome .abbname {
+    grid-row: 1;
+    align-self: end;
+    color: var(--corps-navy);
+    font-family: "Chakra Petch", sans-serif;
+    font-size: 1.05rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+}
+
+.welcome .projcetnm {
+    grid-row: 2;
+    align-self: start;
+    margin-top: 0.15rem;
+    color: var(--secondary-text);
+    font-size: 0.82rem;
+}
+
+.welcome h1,
+.welcome h3 {
+    width: min(1120px, calc(100% - 3rem));
+    margin-right: auto;
+    margin-left: auto;
+    background:
+        linear-gradient(105deg, rgba(8, 26, 49, 0.96), rgba(16, 42, 76, 0.84)),
+        url("Cadet_Blue_Wave_Graphic_11x17.png") center / cover;
+}
+
+.welcome h1 {
+    margin-top: clamp(2rem, 6vw, 4rem);
+    margin-bottom: 0;
+    padding: clamp(2rem, 6vw, 4.5rem) clamp(1.5rem, 6vw, 4.5rem) 1rem;
+    border-radius: 1.5rem 1.5rem 0 0;
+    color: white;
+    font-family: "Chakra Petch", sans-serif;
+    font-size: clamp(2.75rem, 7vw, 5rem);
+    line-height: 1.05;
+}
+
+.welcome h3 {
+    margin-top: 0;
+    margin-bottom: 0;
+    padding: 0 clamp(1.5rem, 6vw, 4.5rem) clamp(2rem, 5vw, 3.5rem);
+    border-radius: 0;
+    color: #e0e9f4;
+    font-size: clamp(1rem, 2vw, 1.2rem);
+    font-weight: 400;
+    line-height: 1.7;
+}
+
+.welcome .option {
+    margin-bottom: auto;
+    padding-bottom: clamp(2.5rem, 7vw, 5rem);
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.welcome .option a {
+    min-height: 8rem;
+    padding: 1.5rem;
+    display: flex;
+    align-items: center;
+    border: 1px solid #d7e0eb;
+    border-top: 4px solid var(--cadet-blue);
+    border-radius: 1rem;
+    color: var(--corps-navy);
+    background: white;
+    box-shadow: 0 0.5rem 1.5rem rgba(16, 42, 76, 0.06);
+    font-family: "Chakra Petch", sans-serif;
+    font-size: 1.2rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: transform 160ms ease, box-shadow 160ms ease, border-color 160ms ease;
+}
+
+.welcome .option a:hover {
+    transform: translateY(-4px);
+    border-top-color: var(--uniform-gold);
+    box-shadow: 0 1rem 2rem rgba(16, 42, 76, 0.12);
+}
+
+.welcome .disclaimer {
+     width: min(1120px, calc(100% - 3rem));
+    margin-right: auto;
+    margin-left: auto;
+    margin-top: 0;
+    margin-bottom: 0;
+    background:
+        linear-gradient(105deg, rgba(48, 33, 0, 0.9), rgba(103, 68, 0, 0.86)),
+        url("Gold_Standard_Wave_Graphic_11x17.png") center / cover;
+
+    color: whitesmoke;
+    padding: 0 clamp(1.5rem, 6vw, 4.5rem) clamp(2rem, 5vw, 3.5rem);
+    border-radius: 0;
+    color: #e0e9f4;
+    font-size: clamp(1rem, 2vw, 1.2rem);
+    font-weight: 400;
+    line-height: 1.7;
+}
+
+.welcome .warning{
+    width: min(1120px, calc(100% - 3rem));
+    margin-right: auto;
+    margin-left: auto;
+    margin-top: 0;
+    margin-bottom: 2.5rem;
+    background:
+        linear-gradient(105deg, rgba(7, 37, 62, 0.88), rgba(21, 86, 128, 0.82)),
+        url("Ocean_Wave_Graphic_11x17.png") center / cover;
+
+    color: whitesmoke;
+    padding: 0 clamp(1.5rem, 6vw, 4.5rem) clamp(2rem, 5vw, 3.5rem);
+    border-radius: 0 0 1.5rem 1.5rem;
+    color: #e0e9f4;
+    font-size: clamp(1rem, 2vw, 1.2rem);
+    font-weight: 400;
+    line-height: 1.7;
+}
+
+.welcome .option a:focus-visible {
+    outline: 3px solid var(--cadet-blue);
+    outline-offset: 4px;
+}
+
+@media (max-width: 640px) {
+    .welcome .logoholder,
+    .welcome .option,
+    .welcome h1,
+    .welcome h3,
+    .welcome .disclaimer,
+    .welcome .warning {
+        width: calc(100% - 2rem);
+    }
+
+    .welcome .option {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .welcome .option a {
+        transition: none;
+    }
+
+    .welcome .option a:hover {
+        transform: none;
+    }
+}
